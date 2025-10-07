@@ -1,23 +1,15 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
-
+import { TestBed } from '@angular/core/testing';
 import { GameService } from './game.service';
 
 describe('GameService', () => {
-  let component: GameService;
-  let fixture: ComponentFixture<GameService>;
+  let service: GameService;
 
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [GameService]
-    })
-    .compileComponents();
-
-    fixture = TestBed.createComponent(GameService);
-    component = fixture.componentInstance;
-    fixture.detectChanges();
+  beforeEach(() => {
+    TestBed.configureTestingModule({});
+    service = TestBed.inject(GameService);
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
+  it('should be created', () => {
+    expect(service).toBeTruthy();
   });
 });
