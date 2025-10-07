@@ -1,0 +1,12 @@
+<h2>History</h2>
+<table border="1" width="100%">
+  <tr>
+    <th>Number</th>
+    <th>Result</th>
+  </tr>
+  <tr *ngFor="let h of gameService.getHistory()">
+    <td>{{ h.number }}</td>
+    <td>{{ h.result }}</td>
+  </tr>
+</table>
+<button (click)="gameService.clearHistory()">Clear History</button>

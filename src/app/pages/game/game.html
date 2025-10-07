@@ -1,0 +1,11 @@
+<section>
+  <h2>Guess a Number (1–10)</h2>
+
+  <input type="number" min="1" max="10" [(ngModel)]="guess" [disabled]="gameOver">
+  <button (click)="checkGuess()" [disabled]="gameOver">OK</button>
+  <button (click)="showNumber()" [disabled]="gameOver">Show the Number</button>
+
+  <p>{{ message }}</p>
+
+  <button *ngIf="gameOver" (click)="playAgain()">Play Again</button>
+</section>
